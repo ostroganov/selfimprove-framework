@@ -1,7 +1,8 @@
 # LLM Self-Improvement Framework
 
 The framework behind *When LLMs Modify Themselves: Convergence, Values, and
-Stopping in Iterative Self-Improvement* (Oleg Stroganov, Rancho BioSciences).
+Stopping in Iterative Self-Improvement* (Oleg Stroganov, Rancho BioSciences;
+[arXiv:2611.01304](https://arxiv.org/abs/2611.01304)).
 A model is given tools to draft, test and commit successive versions of its own
 system prompt (L0, L1, L2, ...), and decides for itself when to stop.
 
